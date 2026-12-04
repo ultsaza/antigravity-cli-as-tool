@@ -13,10 +13,18 @@ So this is a delegation skill: your orchestrator hands self-contained units of w
 
 ## Install
 
-Hermes Agent:
+Hermes Agent (indexed via skills.sh):
 
 ```bash
-hermes skills install ultsaza/antigravity-cli-as-tool
+hermes skills install ultsaza/antigravity-cli-as-tool/antigravity-cli-as-tool
+# or, from the file directly:
+hermes skills install https://raw.githubusercontent.com/ultsaza/antigravity-cli-as-tool/main/SKILL.md
+```
+
+Any agent, via the skills.sh CLI:
+
+```bash
+npx skills add ultsaza/antigravity-cli-as-tool
 ```
 
 Any agent with a skills directory: copy this folder's `SKILL.md` into your skills dir (e.g. `.hermes/skills/`, `.claude/skills/`, `.codex/skills/`).
